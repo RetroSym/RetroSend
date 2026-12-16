@@ -79,7 +79,7 @@ The home screen is a drawn device hub, so it does not depend on the tab bar. Eve
 
 ## Install
 
-Download from the **[latest release](https://github.com/manojanasuri16/RetroSend/releases/latest)**:
+Download from the **[latest release](https://github.com/RetroSym/RetroSend/releases/latest)**:
 
 - **`PythonForS60_1_4_5_3rdEd.sis`**: Nokia's Python for S60 1.4.5 runtime (unchanged). Install it **once**.
 - **`RetroSend-<version>.sis`**: the app for **Python for S60 1.4.5** (N79, N82 and other 3rd Edition phones; keys and the Options menu). Install it after Python, and install each new version over the old one.
@@ -240,8 +240,8 @@ docs/PYS60-NOTES.md     PyS60 pitfalls found while building this
 
 ## More apps for the Nokia N79
 
-- **[RetroTorch](https://github.com/manojanasuri16/RetroTorch)**: a torch app: the camera's LED flash as a steady light, plus the screen, keypad and extra lights.
-- **[RetroTele](https://github.com/manojanasuri16/RetroTele)**: a Telegram client that talks to Telegram directly, no PC or proxy needed.
+- **[RetroTorch](https://github.com/RetroSym/RetroTorch)**: a torch app: the camera's LED flash as a steady light, plus the screen, keypad and extra lights.
+- **[RetroTele](https://github.com/RetroSym/RetroTele)**: a Telegram client that talks to Telegram directly, no PC or proxy needed.
 
 Like this app, both are Python for S60 1.4.5 apps that install to phone memory or the memory card.
 
@@ -249,9 +249,9 @@ Like this app, both are Python for S60 1.4.5 apps that install to phone memory o
 
 The reusable parts of RetroSend live in their own open-source repos (MIT):
 
-- [localsend-py22](https://github.com/manojanasuri16/localsend-py22): the LocalSend protocol v2 client and server for Python 2.2 / PyS60.
-- [pys60-toolbox](https://github.com/manojanasuri16/pys60-toolbox): the memory-card fix (rscfix), packaging tools and Python 2.2 checkers.
-- [symbian-s60v3-toolchain](https://github.com/manojanasuri16/symbian-s60v3-toolchain): the Linux toolchain used to build native Symbian parts.
+- [localsend-py22](https://github.com/RetroSym/localsend-py22): the LocalSend protocol v2 client and server for Python 2.2 / PyS60.
+- [pys60-toolbox](https://github.com/RetroSym/pys60-toolbox): the memory-card fix (rscfix), packaging tools and Python 2.2 checkers.
+- [symbian-s60v3-toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain): the Linux toolchain used to build native Symbian parts.
 
 The full list is on the [RetroArchive Open source page](https://manojanasuri16.github.io/RetroArchive/opensource/), and RetroSend's own page is on [RetroArchive](https://manojanasuri16.github.io/RetroArchive/apps/retrosend/).
 
