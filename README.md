@@ -253,7 +253,7 @@ The reusable parts of RetroSend live in their own open-source repos (MIT):
 - [pys60-toolbox](https://github.com/RetroSym/pys60-toolbox): the memory-card fix (rscfix), packaging tools and Python 2.2 checkers.
 - [symbian-s60v3-toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain): the Linux toolchain used to build native Symbian parts.
 
-The full list is on the [RetroArchive Open source page](https://manojanasuri16.github.io/RetroArchive/opensource/), and RetroSend's own page is on [RetroArchive](https://manojanasuri16.github.io/RetroArchive/apps/retrosend/).
+The full list is on the [RetroArchive Open source page](https://retrosym.github.io/RetroArchive/opensource/), and RetroSend's own page is on [RetroArchive](https://retrosym.github.io/RetroArchive/apps/retrosend/).
 
 ## Credits
 
