@@ -261,6 +261,10 @@ The full list is on the [RetroArchive Open source page](https://retrosym.github.
 - [Python for S60](https://sourceforge.net/projects/pys60/) by Nokia. The releases include Nokia's signed Python for S60 1.4.5 runtime, unchanged.
 - [Ensymble](https://github.com/essaic/ensymble) by Jussi Ylänen, for building SIS packages.
 
+## Credit
+
+If you build on this, a link back to this repository is appreciated.
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Third-party components keep their own licences.
