@@ -1,6 +1,6 @@
 # RetroSend
 
-Send and receive photos, videos, music, any file and text messages between an **old Nokia phone** (S60 3rd Edition such as the N79 and N82, and the touch-screen Nokia 808 PureView) and the **[LocalSend](https://localsend.org) app** on Android, iPhone, Windows, macOS or Linux, over Wi-Fi.
+Send and receive photos, videos, music, any file and text messages between an **old Nokia phone** (any S60v3 phone, FP1 and FP2, and the touch-screen Nokia 808 PureView) and the **[LocalSend](https://localsend.org) app** on Android, iPhone, Windows, macOS or Linux, over Wi-Fi.
 
 RetroSend speaks the LocalSend v2 protocol, so the other device just runs the normal LocalSend app. No cable, no Bluetooth pairing and no PC in between.
 
